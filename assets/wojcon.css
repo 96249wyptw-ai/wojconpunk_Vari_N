@@ -566,3 +566,23 @@ h2{font-size:clamp(30px,3.4vw,44px)}
 .hero .lead strong{color:#fff}
 .header-cta{white-space:nowrap}
 @media (max-width:600px){.ptable td:first-child{width:36%; font-size:15px; word-break:normal; hyphens:auto}}
+/* Kontakt kompakt (Runde 4) */
+.contact-head{align-items:flex-start}
+.contact-head .bub-big{margin:6px 0 0}
+.contact-body{display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:48px; align-items:center}
+.contact-body .photo--bonn{margin:0; transform:rotate(2deg)}
+.contact-body .photo--bonn img{aspect-ratio:4/5}
+@media (max-width:860px){
+  .contact-head{flex-direction:row; align-items:flex-start; gap:12px}
+  .contact-head .bub-big{width:84px; height:46px; margin-top:4px}
+  .contact-body{grid-template-columns:1fr; gap:28px}
+  .contact-body .photo--bonn{max-width:280px; transform:rotate(-2deg)}
+  .contact-body .photo--bonn img{aspect-ratio:4/3}
+}
+.contact-head .bub-big{width:clamp(84px,12vw,160px); height:clamp(46px,6.6vw,88px)}
+.contact-body{align-items:start}
+.contact-main .contact-grid{grid-template-columns:1fr; gap:22px; align-items:start}
+@media (max-width:600px){
+  .contact-cta .btn{font-size:15px; padding:16px 18px; white-space:nowrap}
+  .contact-cta .link-arrow{display:inline-block; margin:14px 0 0 !important}
+}
