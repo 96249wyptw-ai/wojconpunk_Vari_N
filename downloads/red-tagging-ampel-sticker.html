@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Red Tagging mit Ampel-Stickern · TIMwood by WOJcon</title>
+<meta name="description" content="Kostenloser Druckbogen: Ampel-Sticker für Red Tagging (Rot = kann weg, Gelb = reparieren/klären, Grün = alles okay) plus Anleitung für den 3S-Schritt Sortieren." />
+<link rel="stylesheet" href="../assets/fonts.css" />
+<link rel="stylesheet" href="../assets/timwood-docs.css" />
+<style>
+/* Ampel-Sticker: 12 je A4-Seite, Ø 60 mm */
+.legend{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:16px 0}
+.legend div{border:2px solid var(--ink); padding:12px 14px; font-size:14.5px; background:#fff}
+.legend b{display:block; font-family:'Anton',Impact,sans-serif; font-weight:400; font-size:22px; text-transform:uppercase; line-height:1.1; margin-bottom:4px}
+.legend .r b{color:#c8322b} .legend .y b{color:#b07d00} .legend .g b{color:var(--green)}
+ol.steps{margin:8px 0 8px 22px} ol.steps li{margin-bottom:8px; font-size:15px}
+.sheet{display:grid; grid-template-columns:repeat(3,60mm); grid-auto-rows:60mm; gap:4.5mm 8mm; justify-content:center; margin:18px 0}
+.tag{width:60mm; height:60mm; border-radius:50%; position:relative; overflow:hidden; border:.6mm solid var(--ink); display:flex; flex-direction:column; align-items:center; background:#fff;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact}
+.tag .band{width:100%; height:21mm; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; padding-bottom:1.5mm; color:#fff}
+.tag .band b{font-family:'Anton',Impact,sans-serif; font-weight:400; font-size:6.4mm; line-height:1; text-transform:uppercase; letter-spacing:.02em}
+.tag .band small{font-family:'Anonymous Pro',monospace; font-weight:700; font-size:2.5mm; text-transform:uppercase; letter-spacing:.06em; margin-top:.8mm}
+.tag.r .band{background:#c8322b} .tag.y .band{background:var(--yellow); color:var(--ink)} .tag.g .band{background:var(--green)}
+.tag .lines{width:44mm; margin-top:2.6mm; font-family:'Anonymous Pro',monospace; font-weight:700; font-size:2.6mm; color:var(--ink)}
+.tag .lines div{border-bottom:.25mm solid #777; height:5.2mm; display:flex; align-items:flex-end; padding-bottom:.4mm}
+.tag .lines div.w{width:38mm; margin:0 auto}
+.tag .foot{position:absolute; bottom:3mm; font-family:'Anonymous Pro',monospace; font-weight:700; font-size:2.1mm; color:#777}
+.sheet-title{font-family:'Anonymous Pro',monospace; font-weight:700; font-size:13px; text-transform:uppercase; color:var(--green); text-align:center; margin-top:10px}
+@media print{
+  @page{size:A4; margin:12mm}
+  main{max-width:none}
+  .doc-foot{display:none}
+  .print-only{display:block!important}
+  .sheet{margin:6mm 0}
+}
+</style>
+</head>
+<body>
+<header class="doc-head">
+  <a class="wordmark" href="https://timwood.de/" aria-label="TIMwood"><img src="../assets/timwood-logo-hell.svg" alt="TIMwood" /></a>
+  <span>by WOJcon · Lean-Wissen zum Mitnehmen</span>
+</header>
+<main>
+  <p class="kicker">Praktisches zum Anfangen · 3S – Sortieren</p>
+  <h1>Red Tagging mit Ampel-Stickern</h1>
+  <p>Der erste Schritt von 3S ist <strong>Sortieren</strong>. Statt endlos zu diskutieren, bekommt jedes Teil, jedes Werkzeug und jeder Behälter im Bereich einen Sticker. Danach sieht jeder auf einen Blick, was bleibt, was repariert wird und was rausfliegt.</p>
+
+  <div class="legend">
+    <div class="r"><b>Rot – kann weg</b>Wird nicht gebraucht. Raus aus dem Bereich: entsorgen, verkaufen oder ins Sperrlager.</div>
+    <div class="y"><b>Gelb – bleibt, aber …</b>Wird gebraucht, ist aber nicht in Ordnung: reparieren, ersetzen oder klären.</div>
+    <div class="g"><b>Grün – alles okay</b>Wird gebraucht, funktioniert und bekommt seinen festen Platz.</div>
+  </div>
+
+  <h2>So geht's in 30 Minuten</h2>
+  <ol class="steps">
+    <li><strong>Bereich festlegen:</strong> eine Werkbank, ein Regal, eine Linie – nicht gleich die ganze Halle.</li>
+    <li><strong>Mit dem Team durchgehen</strong> und jedes Teil bekleben. Im Zweifel: Wann wurde es zuletzt benutzt?</li>
+    <li><strong>Datum, Kürzel und „Entscheidung bis“ eintragen.</strong> Ohne Frist klebt der rote Punkt nach drei Monaten immer noch.</li>
+    <li><strong>Rot</strong> kommt sofort in eine gemeinsame Sperrzone. Wer etwas zurück will, hat bis zum Stichtag Zeit.</li>
+    <li><strong>Gelb</strong> landet auf einer Liste mit Verantwortlichem und Termin. <strong>Grün</strong> bekommt einen festen, markierten Platz – das ist schon Schritt 2: Systematisieren.</li>
+  </ol>
+  <p class="note"><strong>Drucktipp:</strong> Seiten 2–4 auf A4-Etikettenpapier (vollflächig) drucken und ausschneiden – oder auf normales Papier drucken und mit Klebeband anbringen. Im Druckdialog „Hintergrundgrafiken“ aktivieren, damit die Farben mitkommen. Passende Checkliste: <a href="3s-rundgang-checkliste.html">3S-Rundgang-Checkliste</a>.</p>
+
+  <p class="print-only" style="display:none; font-size:12px; margin-top:14px">TIMwood by WOJcon · Jörg Wojtun · kontakt@wojcon.de · 0228 – 92669692 · timwood.de · wojcon.de</p>
+  <p class="more no-print"><strong>Lieber fertig gedruckt?</strong> Das TIMwood-Sticker-Set (Ampel-Sticker, DOWNTIME-Buchstaben &amp; Co.) gibt's im Workshop oder auf Anfrage: <a href="mailto:kontakt@wojcon.de">kontakt@wojcon.de</a> · 0228 – 92669692</p>
+  <p class="no-print" style="margin-top:20px"><a class="btn" href="javascript:window.print()">🖨 Drucken / als PDF speichern</a></p>
+
+  <div class="pb"></div>
+  <p class="sheet-title">Bogen 1 · Rot – kann weg</p>
+  <div class="sheet" id="sheet-r"></div>
+  <div class="pb"></div>
+  <p class="sheet-title">Bogen 2 · Gelb – reparieren / klären</p>
+  <div class="sheet" id="sheet-y"></div>
+  <div class="pb"></div>
+  <p class="sheet-title">Bogen 3 · Grün – alles okay</p>
+  <div class="sheet" id="sheet-g"></div>
+</main>
+<footer class="doc-foot">© 2026 WOJcon Consulting · Wolbersacker 10, 53359 Rheinbach (lokales Büro: Bonn) · kontakt@wojcon.de · 0228 – 92669692 · <a href="https://www.wojcon.de/">wojcon.de</a> · <a href="https://timwood.de/">timwood.de</a></footer>
+<script>
+{
+  const tags = {
+    r: {title: 'Kann weg', sub: 'Red Tag', extra: 'Grund:'},
+    y: {title: 'Reparieren', sub: 'oder klären', extra: 'Was ist zu tun?'},
+    g: {title: 'Alles okay', sub: 'bleibt am Platz', extra: 'Platz:'}
+  };
+  for (const k of Object.keys(tags)) {
+    const t = tags[k];
+    const one = `<div class="tag ${k}"><div class="band"><b>${t.title}</b><small>${t.sub}</small></div>
+      <div class="lines"><div>Datum:</div><div>Kürzel:</div>${k==='g' ? '' : '<div>Entscheidung bis:</div>'}<div class="w">${t.extra}</div></div>
+      <div class="foot">TIMwood · 3S</div></div>`;
+    document.getElementById('sheet-' + k).innerHTML = one.repeat(12);
+  }
+}
+</script>
+</body>
+</html>

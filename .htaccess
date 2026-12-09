@@ -1,0 +1,22 @@
+# ============================================================
+#  wojcon.de – Weiterleitungen (Apache / IONOS Webhosting)
+#
+#  Alles landet in EINEM Schritt auf  https://www.wojcon.de/...
+#    http://wojcon.de/...      -> https://www.wojcon.de/...
+#    http://www.wojcon.de/...  -> https://www.wojcon.de/...
+#    https://wojcon.de/...     -> https://www.wojcon.de/...
+#  Pfad und Parameter bleiben erhalten. 301 = dauerhaft (gut für Google).
+# ============================================================
+
+RewriteEngine On
+
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://www.%1%{REQUEST_URI} [L,R=301,NE]
+
+# Optional, erst aktivieren, wenn HTTPS ein paar Tage sauber läuft:
+# Browser merken sich dann ein Jahr lang "nur noch HTTPS".
+# <IfModule mod_headers.c>
+#   Header always set Strict-Transport-Security "max-age=31536000"
+# </IfModule>
